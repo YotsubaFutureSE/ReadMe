@@ -33,4 +33,4 @@
 ## ⚡ Fun Fact
 I like anime, especially Yotsuba 🍀
 
-Thank you for Reading, dont forget say bye to my wife
+Thank you for Reading, dont forget say bye to my wife Yotsuba
